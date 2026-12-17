@@ -1,0 +1,132 @@
+NETFLIX BUSINESS INSIGHTS REPORT
+=======================================================
+
+Report Generated: 2026-12-17 16:09:10.046952
+
+1. CONTENT DISTRIBUTION
+-----------------------------------
+Total Titles: 8790
+Movies: 6126
+TV Shows: 2664
+Movie Percentage: 69.69%
+TV Show Percentage: 30.31%
+
+2. TOP 10 COUNTRIES
+-----------------------------------
+       Country  Title Count
+ United States         3240
+         India         1057
+United Kingdom          638
+      Pakistan          421
+     Not Given          287
+        Canada          271
+         Japan          259
+   South Korea          214
+        France          213
+         Spain          182
+
+3. TOP 10 GENRES
+-----------------------------------
+                   Genre  Title Count
+    International Movies         2752
+                  Dramas         2426
+                Comedies         1674
+  International TV Shows         1349
+           Documentaries          869
+      Action & Adventure          859
+               TV Dramas          762
+      Independent Movies          756
+Children & Family Movies          641
+         Romantic Movies          616
+
+4. YEARLY RELEASE TRENDS
+-----------------------------------
+ Release Year  Title Count
+         1925            1
+         1942            2
+         1943            3
+         1944            3
+         1945            4
+         1946            2
+         1947            1
+         1954            2
+         1955            3
+         1956            2
+         1958            3
+         1959            1
+         1960            4
+         1961            1
+         1962            3
+         1963            2
+         1964            2
+         1965            2
+         1966            1
+         1967            5
+         1968            3
+         1969            2
+         1970            2
+         1971            5
+         1972            5
+         1973           10
+         1974            7
+         1975            7
+         1976            9
+         1977            7
+         1978            7
+         1979           11
+         1980           11
+         1981           13
+         1982           17
+         1983           11
+         1984           12
+         1985           10
+         1986           13
+         1987            8
+         1988           18
+         1989           16
+         1990           22
+         1991           17
+         1992           23
+         1993           28
+         1994           22
+         1995           25
+         1996           24
+         1997           38
+         1998           36
+         1999           39
+         2000           37
+         2001           45
+         2002           51
+         2003           59
+         2004           64
+         2005           80
+         2006           96
+         2007           88
+         2008          135
+         2009          152
+         2010          192
+         2011          185
+         2012          236
+         2013          286
+         2014          352
+         2015          555
+         2016          901
+         2017         1030
+         2018         1146
+         2019         1030
+         2020          953
+         2021          592
+
+5. KEY BUSINESS INSIGHTS
+-----------------------------------
+1. Movies represent a larger share of the available Netflix content than TV Shows.
+2. United States is the leading country by title count in this dataset.
+3. International Movies is the most frequently listed genre.
+4. The highest number of titles in the dataset was released in 2018, with 1146 titles.
+
+6. BUSINESS RECOMMENDATIONS
+-----------------------------------
+1. Review the current Movie-heavy content mix and evaluate whether additional TV Show content could diversify the portfolio.
+2. Study the content portfolio of United States to understand its contribution and identify potential regional content opportunities.
+3. Study audience demand for International Movies content before making further investment decisions.
+4. Monitor yearly release trends and combine them with audience engagement data before planning future content acquisition.

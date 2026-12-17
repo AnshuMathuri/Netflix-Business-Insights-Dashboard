@@ -1,0 +1,33 @@
+
+NETFLIX TREND PREDICTION REPORT
+======================================
+
+Selected Model:
+Random Forest
+
+Historical Years:
+1925 to
+2021
+
+Average Historical Yearly Content:
+118.78
+
+First Forecast Year:
+2022
+
+First Predicted Content Count:
+744
+
+Last Forecast Year:
+2026
+
+Last Predicted Content Count:
+744
+
+Trend Interpretation:
+The first predicted yearly content count is
+Above the historical yearly average.
+
+These predictions are estimates based on historical
+release-year patterns. They are not confirmed future
+Netflix releases.

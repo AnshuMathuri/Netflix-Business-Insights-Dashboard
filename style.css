@@ -1,0 +1,27 @@
+
+/* White Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #ffffff !important;
+}
+
+/* Sidebar text */
+[data-testid="stSidebar"] * {
+    color: #222222;
+}
+
+/* Sidebar headings */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #E50914 !important;
+}
+
+/* Sidebar radio labels */
+[data-testid="stSidebar"] label {
+    color: #222222 !important;
+}
+
+/* Sidebar divider */
+[data-testid="stSidebar"] hr {
+    border-color: #dddddd !important;
+}

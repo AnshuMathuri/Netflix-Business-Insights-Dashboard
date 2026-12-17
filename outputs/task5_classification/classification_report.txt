@@ -1,0 +1,13 @@
+NETFLIX CLASSIFICATION MODEL REPORT
+=============================================
+
+Selected Model: Logistic Regression
+
+              precision    recall  f1-score   support
+
+       Movie       0.99      1.00      0.99      1225
+     TV Show       0.99      0.98      0.99       533
+
+    accuracy                           0.99      1758
+   macro avg       0.99      0.99      0.99      1758
+weighted avg       0.99      0.99      0.99      1758

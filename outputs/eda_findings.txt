@@ -1,0 +1,15 @@
+NETFLIX EXPLORATORY DATA ANALYSIS
+=============================================
+
+Total records: 8790
+Total columns: 15
+
+Most common content type: Movie
+Count: 6126
+
+Top country: United States
+Top category: International Movies
+
+Latest release year in dataset: 2021
+
+Note: These findings are based on the available dataset.

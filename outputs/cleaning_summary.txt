@@ -1,0 +1,18 @@
+
+NETFLIX DATA CLEANING SUMMARY
+================================
+
+Original Rows: 8790
+Original Columns: 10
+
+Cleaned Rows: 8790
+Cleaned Columns: 15
+
+Duplicate Rows Removed:
+0
+
+Missing Values Before Cleaning:
+0
+
+Missing Values After Cleaning:
+0
